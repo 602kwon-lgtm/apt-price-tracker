@@ -4,6 +4,20 @@
     "aptNm": "전농SK",
     "dong": "전농동",
     "jibun": "10",
+    "excluUseAr": 59.34,
+    "floor": 17,
+    "buildYear": 2000,
+    "dealDate": "2026-11-26",
+    "amount": 40000,
+    "monthlyRent": 0,
+    "contractTerm": "27.01~29.01",
+    "contractType": "갱신"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "전농SK",
+    "dong": "전농동",
+    "jibun": "10",
     "excluUseAr": 114.3,
     "floor": 17,
     "buildYear": 2000,
@@ -26,6 +40,18 @@
     "monthlyRent": 0,
     "contractTerm": "26.11~28.11",
     "contractType": "갱신"
+  },
+  {
+    "type": "sale",
+    "aptNm": "전농SK",
+    "dong": "전농동",
+    "jibun": "10",
+    "excluUseAr": 84.95,
+    "floor": 21,
+    "buildYear": 2000,
+    "dealDate": "2026-11-17",
+    "amount": 125000,
+    "monthlyRent": 0
   },
   {
     "type": "wolse",
