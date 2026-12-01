@@ -1,5 +1,19 @@
 [
   {
+    "type": "wolse",
+    "aptNm": "대림e-편한세상",
+    "dong": "이문동",
+    "jibun": "225",
+    "excluUseAr": 59.958,
+    "floor": 22,
+    "buildYear": 2003,
+    "dealDate": "2026-11-26",
+    "amount": 5000,
+    "monthlyRent": 180,
+    "contractTerm": "26.12~28.12",
+    "contractType": "신규"
+  },
+  {
     "type": "jeonse",
     "aptNm": "대림e-편한세상",
     "dong": "이문동",
