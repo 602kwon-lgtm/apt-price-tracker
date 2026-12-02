@@ -84,6 +84,18 @@
     "contractType": "갱신"
   },
   {
+    "type": "sale",
+    "aptNm": "한진한화그랑빌",
+    "dong": "월계동",
+    "jibun": "18",
+    "excluUseAr": 59.94,
+    "floor": 25,
+    "buildYear": 2002,
+    "dealDate": "2026-11-11",
+    "amount": 114000,
+    "monthlyRent": 0
+  },
+  {
     "type": "jeonse",
     "aptNm": "한진한화그랑빌",
     "dong": "월계동",
