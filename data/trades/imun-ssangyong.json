@@ -154,6 +154,18 @@
     "aptNm": "쌍용",
     "dong": "이문동",
     "jibun": "64",
+    "excluUseAr": 59,
+    "floor": 11,
+    "buildYear": 2000,
+    "dealDate": "2026-10-20",
+    "amount": 21000,
+    "monthlyRent": 84
+  },
+  {
+    "type": "wolse",
+    "aptNm": "쌍용",
+    "dong": "이문동",
+    "jibun": "64",
     "excluUseAr": 84.89,
     "floor": 20,
     "buildYear": 2000,
