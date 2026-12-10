@@ -1,5 +1,19 @@
 [
   {
+    "type": "jeonse",
+    "aptNm": "한진한화그랑빌",
+    "dong": "월계동",
+    "jibun": "18",
+    "excluUseAr": 84.97,
+    "floor": 17,
+    "buildYear": 2002,
+    "dealDate": "2026-12-09",
+    "amount": 51450,
+    "monthlyRent": 0,
+    "contractTerm": "27.02~29.02",
+    "contractType": "갱신"
+  },
+  {
     "type": "wolse",
     "aptNm": "한진한화그랑빌",
     "dong": "월계동",
