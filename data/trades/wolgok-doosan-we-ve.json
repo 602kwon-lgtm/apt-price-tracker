@@ -1,5 +1,33 @@
 [
   {
+    "type": "wolse",
+    "aptNm": "월곡두산위브",
+    "dong": "하월곡동",
+    "jibun": "222",
+    "excluUseAr": 59.855,
+    "floor": 3,
+    "buildYear": 2003,
+    "dealDate": "2026-12-14",
+    "amount": 5000,
+    "monthlyRent": 170,
+    "contractTerm": "27.03~29.03",
+    "contractType": "신규"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "월곡두산위브",
+    "dong": "하월곡동",
+    "jibun": "222",
+    "excluUseAr": 84.843,
+    "floor": 18,
+    "buildYear": 2003,
+    "dealDate": "2026-12-12",
+    "amount": 47200,
+    "monthlyRent": 0,
+    "contractTerm": "27.01~29.01",
+    "contractType": "갱신"
+  },
+  {
     "type": "jeonse",
     "aptNm": "월곡두산위브",
     "dong": "하월곡동",
@@ -12,6 +40,18 @@
     "monthlyRent": 0,
     "contractTerm": "27.02~29.02",
     "contractType": "신규"
+  },
+  {
+    "type": "sale",
+    "aptNm": "월곡두산위브",
+    "dong": "하월곡동",
+    "jibun": "222",
+    "excluUseAr": 84.992,
+    "floor": 8,
+    "buildYear": 2003,
+    "dealDate": "2026-12-08",
+    "amount": 113000,
+    "monthlyRent": 0
   },
   {
     "type": "wolse",

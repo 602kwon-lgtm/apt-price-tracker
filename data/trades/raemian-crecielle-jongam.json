@@ -1,5 +1,47 @@
 [
   {
+    "type": "jeonse",
+    "aptNm": "래미안크리시엘",
+    "dong": "종암동",
+    "jibun": "80",
+    "excluUseAr": 59.99,
+    "floor": 13,
+    "buildYear": 2004,
+    "dealDate": "2026-12-12",
+    "amount": 52000,
+    "monthlyRent": 0,
+    "contractTerm": "27.02~29.02",
+    "contractType": "갱신"
+  },
+  {
+    "type": "wolse",
+    "aptNm": "래미안크리시엘",
+    "dong": "종암동",
+    "jibun": "80",
+    "excluUseAr": 114.98,
+    "floor": 14,
+    "buildYear": 2004,
+    "dealDate": "2026-12-12",
+    "amount": 30000,
+    "monthlyRent": 160,
+    "contractTerm": "27.03~29.03",
+    "contractType": "신규"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "래미안크리시엘",
+    "dong": "종암동",
+    "jibun": "80",
+    "excluUseAr": 59.99,
+    "floor": 18,
+    "buildYear": 2004,
+    "dealDate": "2026-12-10",
+    "amount": 47250,
+    "monthlyRent": 0,
+    "contractTerm": "27.01~29.01",
+    "contractType": "갱신"
+  },
+  {
     "type": "wolse",
     "aptNm": "래미안크리시엘",
     "dong": "종암동",
