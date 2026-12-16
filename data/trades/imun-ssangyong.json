@@ -14,6 +14,20 @@
     "contractType": "신규"
   },
   {
+    "type": "jeonse",
+    "aptNm": "쌍용",
+    "dong": "이문동",
+    "jibun": "64",
+    "excluUseAr": 114.35,
+    "floor": 6,
+    "buildYear": 2000,
+    "dealDate": "2026-12-12",
+    "amount": 55650,
+    "monthlyRent": 0,
+    "contractTerm": "27.01~29.01",
+    "contractType": "갱신"
+  },
+  {
     "type": "wolse",
     "aptNm": "쌍용",
     "dong": "이문동",
