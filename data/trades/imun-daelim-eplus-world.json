@@ -4,6 +4,20 @@
     "aptNm": "대림e-편한세상",
     "dong": "이문동",
     "jibun": "225",
+    "excluUseAr": 59.958,
+    "floor": 15,
+    "buildYear": 2003,
+    "dealDate": "2026-12-15",
+    "amount": 52000,
+    "monthlyRent": 0,
+    "contractTerm": "27.02~29.02",
+    "contractType": "신규"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "대림e-편한세상",
+    "dong": "이문동",
+    "jibun": "225",
     "excluUseAr": 84.972,
     "floor": 5,
     "buildYear": 2003,
@@ -42,6 +56,18 @@
     "contractType": "갱신"
   },
   {
+    "type": "sale",
+    "aptNm": "대림e-편한세상",
+    "dong": "이문동",
+    "jibun": "225",
+    "excluUseAr": 59.958,
+    "floor": 18,
+    "buildYear": 2003,
+    "dealDate": "2026-11-24",
+    "amount": 120000,
+    "monthlyRent": 0
+  },
+  {
     "type": "jeonse",
     "aptNm": "대림e-편한세상",
     "dong": "이문동",
@@ -54,6 +80,18 @@
     "monthlyRent": 0,
     "contractTerm": "26.11~28.11",
     "contractType": "갱신"
+  },
+  {
+    "type": "sale",
+    "aptNm": "대림e-편한세상",
+    "dong": "이문동",
+    "jibun": "225",
+    "excluUseAr": 84.972,
+    "floor": 2,
+    "buildYear": 2003,
+    "dealDate": "2026-11-19",
+    "amount": 129300,
+    "monthlyRent": 0
   },
   {
     "type": "wolse",
