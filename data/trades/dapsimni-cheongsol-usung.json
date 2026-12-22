@@ -1,5 +1,33 @@
 [
   {
+    "type": "jeonse",
+    "aptNm": "답십리청솔우성",
+    "dong": "답십리동",
+    "jibun": "80",
+    "excluUseAr": 114.76,
+    "floor": 1,
+    "buildYear": 2000,
+    "dealDate": "2026-12-19",
+    "amount": 68000,
+    "monthlyRent": 0,
+    "contractTerm": "27.03~29.03",
+    "contractType": "신규"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "답십리청솔우성",
+    "dong": "답십리동",
+    "jibun": "80",
+    "excluUseAr": 59.89,
+    "floor": 13,
+    "buildYear": 2000,
+    "dealDate": "2026-12-19",
+    "amount": 42000,
+    "monthlyRent": 0,
+    "contractTerm": "27.02~29.02",
+    "contractType": "갱신"
+  },
+  {
     "type": "wolse",
     "aptNm": "답십리청솔우성",
     "dong": "답십리동",
