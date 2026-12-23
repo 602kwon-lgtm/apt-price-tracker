@@ -24,6 +24,20 @@
     "monthlyRent": 0
   },
   {
+    "type": "wolse",
+    "aptNm": "두산",
+    "dong": "답십리동",
+    "jibun": "990",
+    "excluUseAr": 114.97,
+    "floor": 1,
+    "buildYear": 2000,
+    "dealDate": "2026-11-27",
+    "amount": 20000,
+    "monthlyRent": 200,
+    "contractTerm": "27.01~29.01",
+    "contractType": "신규"
+  },
+  {
     "type": "jeonse",
     "aptNm": "두산",
     "dong": "답십리동",
