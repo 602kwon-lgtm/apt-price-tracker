@@ -1,5 +1,31 @@
 [
   {
+    "type": "wolse",
+    "aptNm": "쌍용",
+    "dong": "이문동",
+    "jibun": "64",
+    "excluUseAr": 59.99,
+    "floor": 1,
+    "buildYear": 2000,
+    "dealDate": "2026-12-17",
+    "amount": 33000,
+    "monthlyRent": 7,
+    "contractTerm": "27.02~29.02",
+    "contractType": "갱신"
+  },
+  {
+    "type": "sale",
+    "aptNm": "쌍용",
+    "dong": "이문동",
+    "jibun": "64",
+    "excluUseAr": 59.99,
+    "floor": 2,
+    "buildYear": 2000,
+    "dealDate": "2026-12-16",
+    "amount": 108800,
+    "monthlyRent": 0
+  },
+  {
     "type": "jeonse",
     "aptNm": "쌍용",
     "dong": "이문동",

@@ -504,6 +504,34 @@
     "contractType": "갱신"
   },
   {
+    "type": "wolse",
+    "aptNm": "월곡두산위브(임대)",
+    "dong": "하월곡동",
+    "jibun": "222-1",
+    "excluUseAr": 30.057,
+    "floor": 12,
+    "buildYear": 2003,
+    "dealDate": "2026-10-13",
+    "amount": 1625,
+    "monthlyRent": 15,
+    "contractTerm": "26.11~28.10",
+    "contractType": "갱신"
+  },
+  {
+    "type": "wolse",
+    "aptNm": "월곡두산위브(임대)",
+    "dong": "하월곡동",
+    "jibun": "222-1",
+    "excluUseAr": 30.057,
+    "floor": 8,
+    "buildYear": 2003,
+    "dealDate": "2026-10-13",
+    "amount": 1625,
+    "monthlyRent": 15,
+    "contractTerm": "26.11~28.10",
+    "contractType": "갱신"
+  },
+  {
     "type": "jeonse",
     "aptNm": "월곡두산위브",
     "dong": "하월곡동",

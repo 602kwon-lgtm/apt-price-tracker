@@ -1,5 +1,19 @@
 [
   {
+    "type": "wolse",
+    "aptNm": "한진한화그랑빌",
+    "dong": "월계동",
+    "jibun": "18",
+    "excluUseAr": 84.97,
+    "floor": 17,
+    "buildYear": 2002,
+    "dealDate": "2026-12-22",
+    "amount": 4920,
+    "monthlyRent": 180,
+    "contractTerm": "27.02~29.02",
+    "contractType": "갱신"
+  },
+  {
     "type": "jeonse",
     "aptNm": "한진한화그랑빌",
     "dong": "월계동",
@@ -19,6 +33,20 @@
     "dong": "월계동",
     "jibun": "18",
     "excluUseAr": 59.94,
+    "floor": 18,
+    "buildYear": 2002,
+    "dealDate": "2026-12-12",
+    "amount": 40000,
+    "monthlyRent": 0,
+    "contractTerm": "27.01~29.01",
+    "contractType": "갱신"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "한진한화그랑빌",
+    "dong": "월계동",
+    "jibun": "18",
+    "excluUseAr": 59.94,
     "floor": 22,
     "buildYear": 2002,
     "dealDate": "2026-12-10",
@@ -26,6 +54,20 @@
     "monthlyRent": 0,
     "contractTerm": "26.12~28.12",
     "contractType": "갱신"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "한진한화그랑빌",
+    "dong": "월계동",
+    "jibun": "18",
+    "excluUseAr": 114.97,
+    "floor": 23,
+    "buildYear": 2002,
+    "dealDate": "2026-12-10",
+    "amount": 72000,
+    "monthlyRent": 0,
+    "contractTerm": "27.02~29.02",
+    "contractType": "신규"
   },
   {
     "type": "jeonse",
@@ -85,6 +127,20 @@
     "dong": "월계동",
     "jibun": "18",
     "excluUseAr": 84.97,
+    "floor": 6,
+    "buildYear": 2002,
+    "dealDate": "2026-12-05",
+    "amount": 57700,
+    "monthlyRent": 0,
+    "contractTerm": "27.02~29.02",
+    "contractType": "갱신"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "한진한화그랑빌",
+    "dong": "월계동",
+    "jibun": "18",
+    "excluUseAr": 84.97,
     "floor": 10,
     "buildYear": 2002,
     "dealDate": "2026-12-01",
@@ -133,6 +189,20 @@
     "amount": 20000,
     "monthlyRent": 210,
     "contractTerm": "27.02~29.02",
+    "contractType": "신규"
+  },
+  {
+    "type": "wolse",
+    "aptNm": "한진한화그랑빌",
+    "dong": "월계동",
+    "jibun": "18",
+    "excluUseAr": 114.97,
+    "floor": 13,
+    "buildYear": 2002,
+    "dealDate": "2026-11-27",
+    "amount": 40000,
+    "monthlyRent": 150,
+    "contractTerm": "27.03~29.02",
     "contractType": "신규"
   },
   {
