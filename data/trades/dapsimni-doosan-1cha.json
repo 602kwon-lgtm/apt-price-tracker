@@ -5,6 +5,18 @@
     "dong": "답십리동",
     "jibun": "990",
     "excluUseAr": 59.96,
+    "floor": 4,
+    "buildYear": 2000,
+    "dealDate": "2026-12-18",
+    "amount": 107000,
+    "monthlyRent": 0
+  },
+  {
+    "type": "sale",
+    "aptNm": "두산",
+    "dong": "답십리동",
+    "jibun": "990",
+    "excluUseAr": 59.96,
     "floor": 10,
     "buildYear": 2000,
     "dealDate": "2026-11-28",

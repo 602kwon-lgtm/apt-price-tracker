@@ -4,6 +4,20 @@
     "aptNm": "래미안세레니티",
     "dong": "종암동",
     "jibun": "133",
+    "excluUseAr": 84.98,
+    "floor": 6,
+    "buildYear": 2009,
+    "dealDate": "2026-12-26",
+    "amount": 68200,
+    "monthlyRent": 0,
+    "contractTerm": "26.12~28.12",
+    "contractType": "갱신"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "래미안세레니티",
+    "dong": "종암동",
+    "jibun": "133",
     "excluUseAr": 114.99,
     "floor": 10,
     "buildYear": 2009,
@@ -65,6 +79,20 @@
     "amount": 53000,
     "monthlyRent": 0,
     "contractTerm": "26.12~28.12",
+    "contractType": "갱신"
+  },
+  {
+    "type": "jeonse",
+    "aptNm": "래미안세레니티",
+    "dong": "종암동",
+    "jibun": "133",
+    "excluUseAr": 59.92,
+    "floor": 7,
+    "buildYear": 2009,
+    "dealDate": "2026-11-28",
+    "amount": 59000,
+    "monthlyRent": 0,
+    "contractTerm": "27.01~29.01",
     "contractType": "갱신"
   },
   {
